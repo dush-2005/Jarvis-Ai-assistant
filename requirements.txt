@@ -1,0 +1,8 @@
+pyaudio
+SpeechRecognition
+pyttsx3
+openai
+requests
+pywhatkit
+wikipedia
+python-dotenv
